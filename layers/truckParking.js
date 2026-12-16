@@ -22,7 +22,7 @@ const _TruckParkingLayer = DeferredLoadLayer(
     return new CartoLayer({
       connection: 'bigquery',
       type: MAP_TYPES.TABLE,
-      data: 'cartobq.nexus_demo.truck_parking_locations2',
+      data: 'carto-public-resources.nexus_demo.truck_parking_locations2',
       filled: true,
       stroked: false,
       pointType: 'circle',

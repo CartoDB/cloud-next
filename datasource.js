@@ -38,7 +38,7 @@ function parseWKT(f) {
 export async function getTripData() {
   const data = await getData({
     type: MAP_TYPES.TABLE,
-    source: 'cartobq.nexus_demo.trip_data_3',
+    source: 'carto-public-resources.nexus_demo.trip_data_3',
     connection: 'bigquery',
     format: 'json',
     credentials: {
@@ -54,7 +54,7 @@ export async function getTripData() {
 export async function getPopulationData() {
   const data = await getData({
     type: MAP_TYPES.TABLE,
-    source: `cartobq.nexus_demo.texas_pop_h3`,
+    source: `carto-public-resources.nexus_demo.texas_pop_h3`,
     connection: 'bigquery',
     format: 'json',
     credentials: {

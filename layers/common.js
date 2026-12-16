@@ -7,7 +7,7 @@ import {colorToRGBArray} from '../utils';
 const boundaryProps = {
   connection: 'bigquery',
   type: MAP_TYPES.TABLE,
-  data: 'cartobq.nexus_demo.texas_boundary_simplified',
+  data: 'carto-public-resources.nexus_demo.texas_boundary_simplified',
   filled: false,
   stroked: true,
   credentials: {
