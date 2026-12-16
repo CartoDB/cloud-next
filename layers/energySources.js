@@ -14,7 +14,7 @@ export const COLOR_SCALE = {
 const props = {
   connection: 'bigquery',
   type: MAP_TYPES.TABLE,
-  data: 'cartobq.nexus_demo.renewal_plants',
+  data: 'carto-public-resources.nexus_demo.renewal_plants',
   filled: true,
   stroked: false,
   pointType: 'circle',

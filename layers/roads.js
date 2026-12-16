@@ -8,7 +8,7 @@ const _RoadsLayer = DeferredLoadLayer(() => {
     id: 'roads',
     connection: 'bigquery',
     type: MAP_TYPES.TILESET,
-    data: 'cartobq.nexus_demo.na_roads_simplified_tileset',
+    data: 'carto-public-resources.nexus_demo.na_roads_simplified_tileset',
     credentials: {
       accessToken:
         'YOUR_CARTO_ACCESS_TOKEN'
