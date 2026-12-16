@@ -24,7 +24,7 @@ jobs:
 
       - name: Setup Firebase for deploying
         run: |
-          npm install -g firebase-tools
+          npm install -g firebase-tools@12.9.1
           # Generate the necessary .firebaserc
           firebase --project ${{ env.GCP_PROJECT }} --config firebase.json target:apply hosting default ${{env.GCP_PROJECT }}
 
@@ -32,5 +32,6 @@ jobs:
         uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_CARTO_GNEXT_21 }}
+          firebaseToolsVersion: 12.9.1
           target: default
           channelId: live
